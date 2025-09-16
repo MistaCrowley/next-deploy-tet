@@ -8,8 +8,8 @@ export default function Home() {
           className="dark:invert"
           src="/next.svg"
           alt="Next.js logo"
-          width={180}
-          height={38}
+          width={40}
+          height={10}
           priority
         />
         <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
@@ -18,10 +18,10 @@ export default function Home() {
             <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
               src/app/page.tsx
             </code>
-            .
+            .AAA
           </li>
           <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
+            SaVe AaanANDNd seeeeEEE yOUR changes instantly!?
           </li>
         </ol>
 
